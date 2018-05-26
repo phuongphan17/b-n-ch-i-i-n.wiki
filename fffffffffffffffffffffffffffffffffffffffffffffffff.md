@@ -1,3 +1,0 @@
-<a href="https://nhakhoahollywood.vn/boc-rang-su-co-hai-khong-tac-hai-va-hau-qua/" rel="bookmark" class="plain">【Top 10】Hậu Quả Kinh Hoàng Khi Bọc Răng Sứ Kém Chất Lượng</a>
-
-![](<img class="aligncenter wp-image-7268" src="https://nhakhoahollywood.vn/wp-content/uploads/2018/05/boc-rang-su-co-hai-khong-tac-hai-va-hau-qua.jpg" alt="" width="631" height="383" srcset="https://nhakhoahollywood.vn/wp-content/uploads/2018/05/boc-rang-su-co-hai-khong-tac-hai-va-hau-qua.jpg 911w, https://nhakhoahollywood.vn/wp-content/uploads/2018/05/boc-rang-su-co-hai-khong-tac-hai-va-hau-qua-300x182.jpg 300w, https://nhakhoahollywood.vn/wp-content/uploads/2018/05/boc-rang-su-co-hai-khong-tac-hai-va-hau-qua-768x466.jpg 768w" sizes="(max-width: 631px) 100vw, 631px">)
